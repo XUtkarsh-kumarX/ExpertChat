@@ -1,3 +1,27 @@
+🧠 Project Architecture & Evolution
+This project was built in two distinct phases, showcasing both from-scratch model training and modern RAG integration.
+
+Phase 1: From-Scratch Local LLM Training (The 41M Model)
+Before relying on pre-trained weights, I wanted to understand the underlying mathematics and engineering of Large Language Models.
+
+The Model: I built and trained a custom 41-Million parameter transformer model entirely from scratch.
+
+The Data: Trained locally on my own computer using the TinyStories dataset.
+
+The Goal: To build a foundational understanding of tokenization, self-attention mechanisms, and the rigorous hardware demands of local ML training.
+
+The Outcome: The model successfully learned syntax and basic reasoning! However, I realized a 41M parameter ceiling was too low to grasp and explain highly technical Computer Science subjects for the final Android application.
+
+Phase 2: The Qwen Upgrade & RAG Pipeline
+To make the chatbot a true "CS Expert," I pivoted the architecture to a Retrieval-Augmented Generation (RAG) system.
+
+The Engine: Swapped the custom 41M model for the highly efficient Qwen 1.7B parameter model, running locally via Ollama.
+
+The Knowledge Base: I processed gigabytes of major Computer Science textbooks (PDFs), chunked them, and embedded them into a ChromaDB Vector Database.
+
+The Result: Instead of hallucinating, the LLM now searches the vector database, reads the actual textbook chunks, and returns an answer citing the exact book name and page number.
+
+
 
 # CS Expert Qwen: Local RAG Chatbot
 
