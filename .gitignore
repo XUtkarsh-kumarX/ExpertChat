@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+env/
+
+# Model weights
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+
+# Datasets
+*.csv
+*.jsonl
+.pdf
+# Python cache
+__pycache__/
+vector_db/
+ExpertChatApp/android/app/build/
